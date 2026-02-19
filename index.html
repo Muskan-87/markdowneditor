@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markdown Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT : EDITOR -->
+  <div class="editor">
+    <h2>Markdown Editor</h2>
+
+    <textarea id="markdownInput"
+      placeholder="Write markdown here..."></textarea>
+
+    <button onclick="clearEditor()">Clear Editor</button>
+    <button onclick="togglePreview()">Preview Mode</button>
+  </div>
+
+  <!-- RIGHT : PREVIEW -->
+  <div class="preview">
+    <h2>Live Preview</h2>
+    <div id="previewOutput"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
